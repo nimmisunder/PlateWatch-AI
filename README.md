@@ -2,7 +2,7 @@
 
 A polished Streamlit portfolio prototype that detects a likely vehicle number-plate region, reads the plate using Tesseract OCR, lets a user confirm the result, and stores timestamped records in SQLite.
 
-## Features
+##  Features
 - Dashboard metrics, recent activity, and entry trend
 - Upload JPG, JPEG, PNG, and WEBP images
 - OpenCV preprocessing and candidate plate-region detection
